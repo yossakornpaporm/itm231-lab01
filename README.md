@@ -133,21 +133,24 @@
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
-- **จำนวน commit:** ...
+- **ลิงก์ Repository:** <https://github.com/yossakornpaporm/itm231-lab01>
+- **จำนวน commit:** 4
 
 ผลจาก `git log --oneline`:
 
 ```text
-วางผลลัพธ์ที่นี่
+8426579 (HEAD -> main) Complete lab01 answers
+f407e1a เสร็จข้อ2.2แล้ว
+2c6e2a9 (origin/main, origin/HEAD) ทำข้อ1.1แล้ว
+33d7854 เตรียมไฟล์งานที่บทที่1
 ```
 
 ตรวจตนเองก่อนส่ง:
 
-- [ ] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
-- [ ] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
-- [ ] push ขึ้น GitHub แล้ว เปิดลิงก์ในหน้าต่างไม่ระบุตัวตนได้
-- [ ] ไม่มีไฟล์ลับ เช่น `.env`
+- [x] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
+- [x] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
+- [x] push ขึ้น GitHub แล้ว เปิดลิงก์ในหน้าต่างไม่ระบุตัวตนได้
+- [x] ไม่มีไฟล์ลับ เช่น `.env`
 
 ---
 
